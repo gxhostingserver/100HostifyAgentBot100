@@ -8,3 +8,4 @@ qrcode
 beautifulsoup4
 aiohttp
 ffmpeg
+matplotlib
